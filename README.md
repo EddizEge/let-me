@@ -129,10 +129,4 @@ Built with [Vite](https://vite.dev) and [TypeScript](https://www.typescriptlang.
 
 ## License
 
-[MIT](LICENSE). You may use, change and share this code for any purpose, including commercial work.
-
-**The one condition:** keep the copyright line and the license text with the code, or with any substantial part of it.
-
-**A request, not a condition:** if you publish something made from it, please name the source where people can see it. You can copy this line:
-
-> Based on "Let Me" by Ediz Ege Mercan, https://github.com/EddizEge/let-me
+[MIT](LICENSE). Keep the copyright and license text with the code.
