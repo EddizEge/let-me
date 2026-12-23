@@ -1,0 +1,24 @@
+{
+  "name": "let-me",
+  "private": true,
+  "version": "0.1.0",
+  "description": "A short interactive piece about the world fifty years from now, built by Claude Opus 5.6: every picture and every sound is code.",
+  "license": "MIT",
+  "author": "Ediz Ege Mercan",
+  "homepage": "https://lab.edizegemercan.com/play/let-me/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EddizEge/let-me.git"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.3.7"
+  }
+}
